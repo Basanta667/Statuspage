@@ -1,0 +1,6 @@
+{
+  "name": "FakeCloud Status",
+  "description": "FakeCloud - A high-performance, real-time status dashboard for Pterodactyl panels and nodes with detailed resource monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
